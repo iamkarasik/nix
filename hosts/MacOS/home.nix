@@ -15,7 +15,7 @@
 
   home.packages = with pkgs; [
     aerospace
-    spotify
+    pkgs.unstable.spotify
     pkgs.unstable.docker-client
     pkgs.unstable.colima
   ];
