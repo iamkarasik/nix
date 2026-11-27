@@ -28,8 +28,8 @@ return {
 		},
 	},
 	on_attach = function(client, bufnr)
-		vim.b[bufnr].completion = false
-
+		-- vim.b[bufnr].completion = false
+		
 		local function organize_imports()
 			local encoding = client.offset_encoding or "utf-16"
 			local params = vim.lsp.util.make_range_params(0, encoding)
