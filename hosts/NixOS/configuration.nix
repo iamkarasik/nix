@@ -140,8 +140,6 @@
 
     solaar # For Logitech Mouse Charge %
 
-    deluge
-
     # Wayland screenshot
     slurp
     grim
