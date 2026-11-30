@@ -6,5 +6,5 @@
 }: let
   apps = osConfig.iamkarasik.apps;
 in {
-  home.packages = lib.optional apps.google-chrome.enable pkgs.unstable.google-chrome;
+  home.packages = lib.optional apps.google-chrome.enable pkgs.google-chrome;
 }
